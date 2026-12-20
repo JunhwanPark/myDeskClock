@@ -1,0 +1,13 @@
+/* Fixed-width cards keep the clock steady when individual digits change. */
+.flip-clock #time,.flip-clock #seconds{display:inline-flex;gap:.025em;letter-spacing:0;line-height:1.08;vertical-align:baseline}
+.flip-clock #time{font-size:12vw}.flip-clock #seconds{font-size:3.5vw}
+.flip-digit{position:relative;display:inline-block;width:.57em;height:1.08em;border-radius:.045em;background:#343633;box-shadow:0 .025em .04em #0005;text-align:center;perspective:600px;font-variant-numeric:tabular-nums;color:#eeeadd}
+.flip-digit::after{content:'';position:absolute;left:0;right:0;top:50%;height:1px;background:#151615;z-index:3}
+.flip-digit .face{display:block;line-height:1.08em}
+.flip-digit .flap{position:absolute;left:0;right:0;top:0;height:50%;overflow:hidden;background:#343633;transform-origin:bottom;backface-visibility:hidden;z-index:2;border-radius:.045em .045em 0 0;animation:flip-top .45s ease-in forwards}
+.flip-digit .flap span{display:block;line-height:1.08em}
+.flip-colon{width:.2em;text-align:center;color:#aaa}
+@keyframes flip-top{from{transform:rotateX(0)}to{transform:rotateX(-180deg)}}
+@media(max-aspect-ratio:1/1){.flip-clock #time{font-size:29vw}.flip-clock #seconds{font-size:6vw}}
+@media(orientation:landscape) and (max-height:600px){.flip-clock #time{font-size:21vw}.flip-clock #seconds{font-size:3.5vw}}
+@media(prefers-reduced-motion:reduce){.flip-digit .flap{animation:none;display:none}}
