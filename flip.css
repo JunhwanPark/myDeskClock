@@ -11,3 +11,5 @@
 @media(max-aspect-ratio:1/1){.flip-clock #time{font-size:29vw}.flip-clock #seconds{font-size:6vw}}
 @media(orientation:landscape) and (max-height:600px){.flip-clock #time{font-size:21vw}.flip-clock #seconds{font-size:3.5vw}}
 @media(prefers-reduced-motion:reduce){.flip-digit .flap{animation:none;display:none}}
+
+@media (min-aspect-ratio:1/1) and (min-height:601px){.flip-clock #time{font-size:19.5vw}.flip-clock #seconds{font-size:3.5vw}}
