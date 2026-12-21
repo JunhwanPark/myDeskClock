@@ -40,3 +40,7 @@ The app interface is now English, including dates, weekday headings, settings an
 ## Clock font
 
 Settings → Font offers Pretendard and Digital (DSEG7 Classic Regular). The selection is saved independently of Plain/Flip style and applies only to hours, minutes and seconds. The digital font and OFL license are bundled under assets, with no font CDN dependency at runtime. Digital flip cards have wider cells for the segment glyphs. Clock sizing recalculates when switching fonts and after a webfont finishes loading.
+
+## Moon phase
+
+A small moon icon appears beside the calendar month heading. It updates with the selected city's calendar date, without API calls. The eight-phase icon is a decorative approximation using a 29.530588853-day mean lunar cycle from the new moon of 2000-01-06 18:14 UTC, evaluated at nominal UTC noon for that calendar date. Hover or accessibility text provides the English phase name. It is not an exact astronomical event calculation or a location-specific view of lunar orientation.
