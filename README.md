@@ -44,3 +44,9 @@ Settings → Font offers Pretendard and Digital (DSEG7 Classic Regular). The sel
 ## Moon phase
 
 A small moon icon appears beside the calendar month heading. It updates with the selected city's calendar date, without API calls. The eight-phase icon is a decorative approximation using a 29.530588853-day mean lunar cycle from the new moon of 2000-01-06 18:14 UTC, evaluated at nominal UTC noon for that calendar date. Hover or accessibility text provides the English phase name. It is not an exact astronomical event calculation or a location-specific view of lunar orientation.
+
+## Focus timer
+
+Settings → Focus timer switches only the left time display to a countdown. Choose 1 minute through 99 hours 59 minutes (default 9 hours), then Start / Restart. Pause / Resume preserves remaining time; Back to clock cancels the timer. The date, calendar and weather continue to use the selected city. The countdown always uses duration hours (not 12-hour clock formatting), preserves the selected font/style, and displays an end time and a slowly filling progress bar.
+
+The session is saved locally and uses an absolute deadline, so sleeping tabs and reloading do not restart the countdown. Completion shows 00:00 with “Focus complete”; no sound or background notification is promised. Changing the device clock can affect the deadline. Tests cover a 9-hour session, progress, pause/resume, reload restoration, completion and returning to clock mode.

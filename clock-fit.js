@@ -16,6 +16,7 @@
  window.addEventListener('resize',schedule);
  document.getElementById('clock-font').addEventListener('change',schedule);
  document.addEventListener('clockfontloaded',schedule);
+ document.addEventListener('focuschange',schedule);
  if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',schedule);
  document.getElementById('clock-style').addEventListener('change',schedule);
  document.getElementById('hour-format').addEventListener('change',schedule);
