@@ -52,3 +52,7 @@ Settings → Focus timer switches only the left time display to a countdown. Cho
 The session is saved locally and uses an absolute deadline, so sleeping tabs and reloading do not restart the countdown. Completion shows 00:00 with “Focus complete”; no sound or background notification is promised. Changing the device clock can affect the deadline. Tests cover a 9-hour session, progress, pause/resume, reload restoration, completion and returning to clock mode.
 
 Bebas Neue is also available under Settings → Font. This condensed display font is bundled locally with its SIL OFL license, and uses slightly narrower flip cards. It applies to the time digits only; selection, restoration and font-load resizing work like the other clock fonts. Source: https://github.com/google/fonts/tree/main/ofl/bebasneue
+
+## Daylight arc
+
+A small, muted sunrise-to-sunset arc appears between weather and calendar. Its dot shows progress through the selected city's daylight hours; at night it sits below the horizon with Before sunrise / After sunset. Exact times are available through the graphic title and accessible SVG description. Data comes from the existing weather request and is checked against the city's local date. The arc is schematic, not a solar-altitude chart. It hides when the day's data is absent or sunrise/sunset is unavailable (including polar cases).
