@@ -8,8 +8,8 @@
   if(label.hidden)return;
   var percent=Math.round(level*100),charging=battery.charging;
   label.textContent=(charging?'⚡ ':'')+percent+'%';
-  label.setAttribute('aria-label','배터리 '+percent+'%'+(charging?' · 충전 중':''));
-  label.title='배터리 '+percent+'%'+(charging?' · 충전 중':'');
+  label.setAttribute('aria-label','Battery '+percent+'%'+(charging?' · Charging':''));
+  label.title='Battery '+percent+'%'+(charging?' · Charging':'');
   label.classList.toggle('low',!charging&&percent<=20);
  }
  async function refresh(){

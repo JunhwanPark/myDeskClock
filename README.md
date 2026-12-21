@@ -32,3 +32,7 @@ Pretendard 폰트와 라이선스는 assets에 포함했습니다. 비밀 키 �
 이 기능은 고정 위치 표시를 줄이는 보조 기능이며 OLED 번인 방지를 보장하지 않습니다. 낮은 밝기와 사용하지 않을 때 화면 끄기를 함께 권장합니다.
 
 시계 크기는 기기 종류에 관계없이 실제 시계 영역 너비를 측정해 시·분·초가 들어가는 크기로 계산합니다. 창 크기 변경, 회전, 폰트 로드와 시계 스타일 변경 시 재계산하며 초 갱신마다 측정하지 않습니다. 가로·세로 화면의 배치 전환은 유지합니다.
+
+## Interface update
+
+The app interface is now English, including dates, weekday headings, settings and status messages. Flip clock is the default when no explicit clock style has been saved; existing Plain selections remain valid. The Seoul secondary clock has been removed. Earlier sections describe the implementation history and may refer to the former Korean interface.
