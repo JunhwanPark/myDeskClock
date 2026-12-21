@@ -36,3 +36,7 @@ Pretendard 폰트와 라이선스는 assets에 포함했습니다. 비밀 키 �
 ## Interface update
 
 The app interface is now English, including dates, weekday headings, settings and status messages. Flip clock is the default when no explicit clock style has been saved; existing Plain selections remain valid. The Seoul secondary clock has been removed. Earlier sections describe the implementation history and may refer to the former Korean interface.
+
+## Clock font
+
+Settings → Font offers Pretendard and Digital (DSEG7 Classic Regular). The selection is saved independently of Plain/Flip style and applies only to hours, minutes and seconds. The digital font and OFL license are bundled under assets, with no font CDN dependency at runtime. Digital flip cards have wider cells for the segment glyphs. Clock sizing recalculates when switching fonts and after a webfont finishes loading.

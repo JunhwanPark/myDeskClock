@@ -14,6 +14,9 @@
  }
  function schedule(){if(!queued){queued=true;requestAnimationFrame(fit)}}
  window.addEventListener('resize',schedule);
+ document.getElementById('clock-font').addEventListener('change',schedule);
+ document.addEventListener('clockfontloaded',schedule);
+ if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',schedule);
  document.getElementById('clock-style').addEventListener('change',schedule);
  document.getElementById('hour-format').addEventListener('change',schedule);
  if(window.ResizeObserver)new ResizeObserver(function(entries){var width=entries[0].contentRect.width;if(Math.abs(width-lastWidth)>.1){lastWidth=width;schedule()}}).observe(clock);

@@ -13,3 +13,9 @@
 @media(prefers-reduced-motion:reduce){.flip-digit .flap{animation:none;display:none}}
 
 @media (min-aspect-ratio:1/1) and (min-height:601px){.flip-clock #time{font-size:19.5vw}.flip-clock #seconds{font-size:3.5vw}}
+
+@font-face{font-family:DSEG7;src:url('./assets/DSEG7Classic-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+.digital-clock #time,.digital-clock #seconds{font-family:DSEG7,monospace;font-weight:400;letter-spacing:0;font-synthesis:none}
+.digital-clock .flip-digit{width:.8em;height:1.28em}
+.digital-clock .flip-digit .face,.digital-clock .flip-digit .flap span{line-height:1.28em}
+.digital-clock .flip-colon{font-family:Pretendard,sans-serif}
